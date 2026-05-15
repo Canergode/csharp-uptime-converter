@@ -1,0 +1,28 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace UpTimeConverter 
+{
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            // Get system uptime in milliseconds
+            var milliseconds = Environment.TickCount;
+
+            // Convert to seconds,minutes and hours 
+            var seconds = milliseconds / 1000;
+            var minutes = seconds / 60;
+            var hours = minutes / 60;
+
+            Console.WriteLine(hours + " hours since system started.");
+            Console.ReadLine();
+        }
+
+    }
+
+}
